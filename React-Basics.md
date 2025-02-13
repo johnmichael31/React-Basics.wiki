@@ -214,5 +214,3 @@ export default UserList;
 👉 Fetches and displays a list of users.
 
 ---
-
-Would you like more advanced examples? 🚀
